@@ -21,164 +21,46 @@
 
 ## Sobre
 
-Desenvolvo software para **web, mobile e desktop** — do backend ao deploy em produção.
-
+Desenvolvo software para **web, mobile e desktop**, do backend ao deploy em produção.
 Fundei a **FiveOne Solutions**, onde construo soluções com NFC, QR Code, automações e IA. Tenho projetos rodando para clientes reais, SaaS em produção gerando receita e apps usados por empresas.
-
 Background em infraestrutura de TI me dá visão completa da stack: do código ao servidor.
 Estudo **Cybersecurity** com foco em pentest (HTB, PortSwigger). Concluindo **ADS no UniCEUB**.
 
----
-
 ## Stack
 
-### Linguagens
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="36" title="Dart"/>
-</p>
+- **Linguagens:** TypeScript, JavaScript, Python, Dart
+- **Backend e APIs:** Node.js, NestJS, Express, FastAPI
+- **Mobile e frontend:** Flutter, Next.js, React, Tailwind CSS
+- **Desktop:** Python, Qt6 / PySide6
+- **Banco de dados e storage:** PostgreSQL, Redis, SQLite, Prisma ORM
+- **DevOps e infra:** Docker, Linux, Git, GitHub Actions
 
-### Backend & APIs
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" title="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="36" title="NestJS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="36" title="Express"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="36" title="FastAPI"/>
-</p>
+## Projetos
 
-### Mobile & Frontend
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="36" title="Flutter"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="36" title="Next.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" title="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" title="Tailwind CSS"/>
-</p>
+### Código aberto
 
-### Desktop
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qt/qt-original.svg" height="36" title="Qt6 / PySide6"/>
-</p>
+- **[Cobra](https://github.com/alencarrgabriel/cobra):** plataforma cívica que mostra o que fazem os políticos que representam você, só com fatos e fonte oficial.
+- **[InteraEdu](https://github.com/alencarrgabriel/intera_edu):** rede social exclusiva para universitários, com verificação por e-mail institucional.
 
-### Banco de Dados & Storage
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" title="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="36" title="Redis"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="36" title="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="36" title="Prisma ORM"/>
-</p>
+### Produtos em produção e em desenvolvimento (código privado)
 
-### DevOps & Infra
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" title="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" title="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="36" title="GitHub Actions"/>
-</p>
+- **Mão Na Roda** (em produção, código privado): consulta veicular via WhatsApp, com funil de vendas e pagamento PIX integrado.
+  <!-- ADICIONAR: print ou métrica -->
+- **MargemReal** (em produção, código privado): SaaS para cálculo de custo de importação China-Brasil, incluindo fretes, impostos e taxas alfandegárias.
+  <!-- ADICIONAR: print ou métrica -->
+- **Lunna** (beta, código privado): SaaS de agendamentos para pequenas empresas, com painel do prestador e agendamento público. [Abrir o app](https://app.lunnaapp.tech/)
+  <!-- ADICIONAR: print ou métrica -->
+- **FiveOne Platform** (em desenvolvimento, código privado): feita com NestJS, Next.js 15 e Turborepo.
+  <!-- ADICIONAR: print ou métrica -->
 
----
-
-## Projetos em Destaque
-
-### [Mão Na Roda](https://github.com/alencarrgabriel/mao-na-roda-bot-ts) — Chatbot WhatsApp · **Em produção, gerando receita**
-
-> Consulta veicular via WhatsApp com funil de vendas e pagamento PIX integrado.
-
-- Funil completo: consulta gratuita → upsell → cobrança PIX → entrega automática de PDF
-- Integração Z-API (WhatsApp), OpenPix (PIX) e APIs de dados veiculares
-- Sessões com expiração, debounce de webhooks duplicados e fila de retry com Redis
-- Painel admin com métricas de funil, receita e logs em tempo real
-- Deploy em VPS Linux com Docker Compose + Caddy (HTTPS automático) + Sentry
-
-**Stack:** `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `Redis` `Docker` `Caddy` `Z-API` `OpenPix`
-
----
-
-### MargemReal — Motor de Landed Cost · **Em produção**
-
-> Plataforma SaaS para cálculo de custo de importação China-Brasil, incluindo fretes, impostos e taxas alfandegárias.
-
-- Motor de cálculo de Landed Cost com múltiplos regimes tributários
-- API em FastAPI com autenticação e multi-tenant
-- Frontend em Next.js com simulador interativo
-- Deploy containerizado na Hetzner
-
-**Stack:** `Python` `FastAPI` `Next.js` `PostgreSQL` `Docker`
-
----
-
-### Lunna · **Beta**
-
-> SaaS de agendamentos para pequenas empresas, com painel do prestador e booking público.
-
-- Arquitetura multi-tenant com isolamento de dados por cliente
-- API modular em NestJS com Prisma ORM
-- Frontend em Next.js 15 (App Router) com SSR
-
-🔗 [app.lunnaapp.tech](https://app.lunnaapp.tech/)
-
-**Stack:** `NestJS` `Next.js 15` `TypeScript` `PostgreSQL` `Prisma` `Docker`
-
----
-
-### [InteraEdu](https://github.com/alencarrgabriel/intera_edu) — Rede Social Acadêmica
-
-> Rede social exclusiva para universitários, com verificação por e-mail institucional.
-
-- App Flutter 3 com Clean Architecture, BLoC e suporte Android/Web/iOS
-- Backend NestJS 10 com TypeORM e autenticação JWT
-- Object storage com MinIO (S3-compatible) para mídia
-- Infra containerizada: Node 20, PostgreSQL 16, Redis 7, MinIO
-
-**Stack:** `Flutter` `Dart` `NestJS` `TypeORM` `PostgreSQL` `Redis` `MinIO` `Docker`
-
----
-
-### Feliz no Simples — App Mobile + Backend
-
-> Plataforma mobile com busca geoespacial, chat em tempo real e CI/CD automatizado.
-
-- Flutter com BLoC e GetIt (injeção de dependência)
-- NestJS com Firebase Auth (Google/Apple), JWT e PostGIS para geolocalização
-- Chat em tempo real com Socket.IO + Redis
-- Pipeline CI/CD com GitHub Actions + Docker
-
-**Stack:** `Flutter` `NestJS` `PostgreSQL` `PostGIS` `Socket.IO` `Firebase` `GitHub Actions`
-
----
-
-### [Gerador de Recibos](https://github.com/alencarrgabriel/GeradorRecibos) — App Desktop · **Usado por empresa**
-
-> Aplicativo desktop para geração de recibos PDF e controle financeiro. Em uso operacional por uma empresa real.
-
-- Interface PySide6 (Qt6) com temas claro/escuro
-- Geração de PDF com ReportLab e backup automático
-- Autenticação com PBKDF2 e Clean Architecture
-
-**Stack:** `Python` `PySide6` `Qt6` `ReportLab` `SQLite`
-
----
-
-### Clientes reais — Landing Pages
-
-Sites desenvolvidos e entregues para empresas, em uso ativo:
+<!-- confirmar autorização
+### Clientes
 
 | Cliente | Segmento |
 |---------|----------|
 | STAR Assessoria | Assessoria contábil |
 | Fisio Corpus | Fisioterapia |
-
----
-
-## 🚀 Atualmente construindo
-
-| Projeto | Status | Stack |
-|---------|--------|-------|
-| **Lunna** | Beta → lançamento | NestJS · Next.js 15 · PostgreSQL |
-| **MargemReal** | Em produção | FastAPI · Next.js · PostgreSQL |
-| **FiveOne Platform** | Em desenvolvimento | NestJS · Next.js 15 · Turborepo |
+-->
 
 ---
 
